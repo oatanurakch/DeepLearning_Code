@@ -1,0 +1,1 @@
+pyuic5 -x gui.ui -o B6xxxxxx_ui.py
